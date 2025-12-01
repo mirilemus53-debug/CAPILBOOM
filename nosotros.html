@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedad Intelectual - CAPILBOOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">CAPILBOOM</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html" class="active">Propiedad Intelectual</a></li>
+                    <li><a href="mision.html">Servicio</a></li>
+                    <li><a href="vision.html">Nuestra Etiqueta</a></li>
+                    <li><a href="contacto.html">Contáctanos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="content-section">
+            <h2>Propiedad Intelectual</h2>
+            <div class="content-flex">
+                <div class="text">
+            
+                      <P style="text-align: justify; line-height: 1.5;">  
+                      CapilBoom protege su identidad mediante elementos originales creados específicamente para la marca.
+                      El nombre CapilBoom, el logotipo, el lema “Haz florecer tu cabello de manera natural” y el diseño de la etiqueta y envase son propiedad de la empresa.
+                      Estos elementos pueden registrarse ante el Instituto Mexicano de la Propiedad Industrial (IMPI) para asegurar derechos exclusivos sobre el uso de la marca, prevenir imitaciones y garantizar la autenticidad del producto.
+                      La receta del suero también puede considerarse un secreto industrial, ya que combina ingredientes naturales en proporciones específicas que ofrecen resultados visibles y efectivos.
+                    </P>
+                      <h3>Originalidad Garantizada</h3>
+                      <ul>
+                        <li style= "line-height: 1.5;"><strong>Marca protegida:</strong> Nuestro nombre y logotipo son creaciones originales.</li>
+                        <li style= "line-height: 1.5;"><strong>Autenticidad:</strong> Cada diseño y fórmula pertenece exclusivamente a CapilBoom.</li>
+                        <li style= "line-height: 1.5;"><strong>Derechos reservados:</strong> Evita usos no autorizados de nuestra imagen y concepto.</li>   
+                    
+                      </ul>
+                    <div class="carousel">
+                        <div class="slides fade">
+                          <img src="images/imagen2.png" alt= "Reciclaje">
+                        </div>
+                        <div class="slides fade">
+                          <img src="images/CABELLO.jpeg" alt="Cabello">
+                    </div>
+                        <div class="slides fade">
+                          <img src="images/imagen3.jpeg" alt="productos naturales">
+                        </div>
+                        <div class="slides fade">
+                          <img src="images/imagen.jpeg" alt="Ingredientes">
+                        </div>
+                        <div class="slides fade">
+                          <img src="images/img6.png" alt="Ingredientes">
+                        </div>
+                      
+                        <!-- Controles -->
+                        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                      </div>
+                      
+                      <!-- Puntos indicadores -->
+                      <div class="dots-container">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                      </div>
+                      
+                      <script>
+                      let slideIndex = 0;
+                      let slideTimer;
+                      
+                      function showSlides() {
+                        const slides = document.getElementsByClassName("slides");
+                        const dots = document.getElementsByClassName("dot");
+                      
+                        for (let i = 0; i < slides.length; i++) {
+                          slides[i].style.display = "none";
+                        }
+                        slideIndex++;
+                        if (slideIndex > slides.length) { slideIndex = 1 }
+                      
+                        for (let i = 0; i < dots.length; i++) {
+                          dots[i].className = dots[i].className.replace(" active-dot", "");
+                        }
+                      
+                        slides[slideIndex-1].style.display = "block";
+                        dots[slideIndex-1].className += " active-dot";
+                        slideTimer = setTimeout(showSlides, 4000); // cada 4 segundos
+                      }
+                      
+                      function plusSlides(n) {
+                        clearTimeout(slideTimer);
+                        slideIndex += n - 1;
+                        showSlides();
+                      }
+                      
+                      function currentSlide(n) {
+                        clearTimeout(slideTimer);
+                        slideIndex = n - 1;
+                        showSlides();
+                      }
+                      
+                      document.addEventListener("DOMContentLoaded", showSlides);
+                      </script>
+                      
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CAPILBOOM. Todos los derechos reservados.</p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
